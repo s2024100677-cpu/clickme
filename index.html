@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First JavaScript Program</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      margin-top: 60px;
+      background-color: #f4f6f9;
+      color: #1e293b; /* Primary dark slate text color */
+    }
+    
+    h1 {
+      color: #0f172a;
+      font-family: 'Trebuchet MS', sans-serif;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      font-family: inherit;
+      font-weight: 600;
+      color: #ffffff; /* White button text */
+      background-color: #2563eb; /* Vibrant royal blue */
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+      font-family: 'Courier New', Courier, monospace;
+      color: #7c3aed; /* Vibrant purple text output */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript Demo</h1>
+
+  <button onclick="showMessage()">Click Me</button>
+
+  <p id="message"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerHTML = "Welcome to Integrative Programming 2!";
+    }
+  </script>
+
+</body>
+</html>
